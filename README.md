@@ -1,5 +1,6 @@
 # react-toast-native
 
+[![npm](https://img.shields.io/npm/v/react-toast-native.svg)](https://www.npmjs.com/package/react-toast-native)
 [![MIT License](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![GitHub](https://img.shields.io/badge/GitHub-iamadhitya1-blue?logo=github)](https://github.com/iamadhitya1)
 ![Zero Dependencies](https://img.shields.io/badge/dependencies-0-brightgreen)
@@ -28,7 +29,7 @@
 ## Install
 
 ```bash
-git clone https://github.com/iamadhitya1/react-toast-native
+npm install react-toast-native
 ```
 
 ---
@@ -38,7 +39,7 @@ git clone https://github.com/iamadhitya1/react-toast-native
 ### 1. Wrap your app
 
 ```jsx
-import { ToastProvider } from './react-toast-native/src'
+import { ToastProvider } from 'react-toast-native'
 
 export default function App() {
   return (
@@ -52,7 +53,7 @@ export default function App() {
 ### 2. Use anywhere
 
 ```jsx
-import { useToast } from './react-toast-native/src'
+import { useToast } from 'react-toast-native'
 
 function MyComponent() {
   const { toast } = useToast()

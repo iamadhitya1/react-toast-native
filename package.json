@@ -5,6 +5,7 @@
   "type": "module",
   "main": "./src/index.js",
   "exports": { ".": "./src/index.js" },
+  "files": ["src", "README.md", "LICENSE"],
   "keywords": ["react", "toast", "notification", "alert", "snackbar", "zero-dependency"],
   "author": "M Adhitya",
   "license": "MIT",
