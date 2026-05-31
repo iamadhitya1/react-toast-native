@@ -10,6 +10,10 @@
 
 **2 exports. ~80 lines. No config needed.**
 
+<div align="center">
+  <img src="./demo.svg" alt="react-toast-native demo" width="520"/>
+</div>
+
 ---
 
 ## Features
