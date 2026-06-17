@@ -1,15 +1,31 @@
 {
   "name": "react-toast-native",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Lightweight toast notifications for React. Zero dependencies, 4 types, fully customizable.",
   "type": "module",
   "main": "./src/index.js",
-  "exports": { ".": "./src/index.js" },
-  "files": ["src", "README.md", "LICENSE"],
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
   "keywords": [
-    "react", "toast", "notification", "alert", "snackbar", "zero-dependency",
-    "react-toast", "react-notification", "toast-message", "lightweight",
-    "no-dependencies", "customizable-toast", "react-alert"
+    "react",
+    "toast",
+    "notification",
+    "alert",
+    "snackbar",
+    "zero-dependency",
+    "react-toast",
+    "react-notification",
+    "toast-message",
+    "lightweight",
+    "no-dependencies",
+    "customizable-toast",
+    "react-alert"
   ],
   "author": {
     "name": "M. Adhitya",
@@ -18,7 +34,9 @@
   },
   "homepage": "https://iamadhitya.vercel.app",
   "license": "MIT",
-  "peerDependencies": { "react": ">=17.0.0" },
+  "peerDependencies": {
+    "react": ">=17.0.0"
+  },
   "repository": {
     "type": "git",
     "url": "https://github.com/iamadhitya1/react-toast-native"
