@@ -6,8 +6,17 @@
   "main": "./src/index.js",
   "exports": { ".": "./src/index.js" },
   "files": ["src", "README.md", "LICENSE"],
-  "keywords": ["react", "toast", "notification", "alert", "snackbar", "zero-dependency"],
-  "author": "M Adhitya",
+  "keywords": [
+    "react", "toast", "notification", "alert", "snackbar", "zero-dependency",
+    "react-toast", "react-notification", "toast-message", "lightweight",
+    "no-dependencies", "customizable-toast", "react-alert"
+  ],
+  "author": {
+    "name": "M. Adhitya",
+    "url": "https://iamadhitya.vercel.app",
+    "email": "adhitya5119@gmail.com"
+  },
+  "homepage": "https://iamadhitya.vercel.app",
   "license": "MIT",
   "peerDependencies": { "react": ">=17.0.0" },
   "repository": {
