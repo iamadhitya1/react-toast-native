@@ -1,6 +1,6 @@
 {
   "name": "react-toast-native",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Lightweight toast notifications for React. Zero dependencies, 4 types, fully customizable.",
   "type": "module",
   "main": "./src/index.js",
