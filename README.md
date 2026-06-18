@@ -6,9 +6,9 @@
 ![Zero Dependencies](https://img.shields.io/badge/dependencies-0-brightgreen)
 ![React](https://img.shields.io/badge/React-17%2B-61DAFB?logo=react)
 
-> Lightweight toast notifications for React. Zero dependencies. 4 types. Fully customizable.
+> Zero-dependency toast notifications for React. ~80 lines of source. No stylesheet. Fully auditable.
 
-**2 exports. ~80 lines. No config needed.**
+**2 exports. No config needed. Fits in your head.**
 
 <div align="center">
   <img src="./demo.svg" alt="react-toast-native demo" width="520"/>
@@ -16,17 +16,38 @@
 
 ---
 
+## When to use this
+
+Use `react-toast-native` when:
+- You're building a **library or component** and can't take on transitive dependencies
+- You want toast notifications **small enough to read the entire source in 2 minutes**
+- You need to **dismiss a toast programmatically** by ID (loading → success pattern)
+- You want zero CSS imports — fully inline-styled, no stylesheet conflicts
+
+When react-hot-toast or react-toastify are the better choice: if you need promise-based toasts, toast.loading() patterns, rich custom components inside toasts, or you're building a large consumer app where bundle size is not a concern — use those. They're excellent and battle-tested.
+
+---
+
+## Why not react-hot-toast?
+
+`react-hot-toast` is great. If you're building a standard web app, use it.
+
+`react-toast-native` exists for a different constraint: **zero transitive dependencies and fully auditable source**. When you're publishing a library yourself, or your project has strict dependency policies, pulling in react-hot-toast means pulling in its peer requirements and shipping code you didn't write. `react-toast-native` is ~80 lines — you can read every line before shipping it.
+
+---
+
 ## Features
 
-- ✅ `success`, `error`, `info`, `warning` types
-- ✅ Custom icons per toast
-- ✅ Top or bottom positioning
-- ✅ Auto-dismiss with configurable duration
-- ✅ Click to dismiss
-- ✅ Max visible toasts limit
-- ✅ Custom color schemes
-- ✅ Slide-in animation
-- ✅ Zero dependencies — pure React + inline styles
+- `success`, `error`, `info`, `warning` types
+- Custom icons per toast
+- Top or bottom positioning
+- Auto-dismiss with configurable duration
+- Click to dismiss
+- Max visible toasts limit
+- Custom color schemes per type
+- Slide-in animation
+- Programmatic dismiss by ID
+- Zero dependencies — pure React + inline styles
 
 ---
 
@@ -126,7 +147,7 @@ Built from the real implementation powering **[Sage](https://joinsage.vercel.app
 
 ## Author
 
-**[M. Adhitya](https://iamadhitya.vercel.app)** — Founder of [Rewrite Labs](https://rewritelabs.vercel.app), final-year B.Tech Computer Engineering student at IITRAM Ahmedabad. Builds AI products and open source libraries.
+**[M. Adhitya](https://iamadhitya.vercel.app)** — Founder, [Rewrite Labs](https://rewritelabs.vercel.app)
 
 ## License
 

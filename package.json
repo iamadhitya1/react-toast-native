@@ -25,7 +25,11 @@
     "lightweight",
     "no-dependencies",
     "customizable-toast",
-    "react-alert"
+    "react-alert",
+    "hot-toast-alternative",
+    "toastify-alternative",
+    "minimal-toast",
+    "auditable"
   ],
   "author": {
     "name": "M. Adhitya",
